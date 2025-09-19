@@ -1,0 +1,355 @@
+@import url('../general/variables.css');
+@import url('../general/typography.css');
+@import url('../reset/reset.css');
+@import url('../components/header_index.css');
+@import url('../components/footer.css');
+
+/* Body background and height to get scrollbar */
+body {
+    background: var(--background-color-dark);
+    max-width: 100vw;
+}
+
+/* Service Section (Container) */
+.services {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3rem 1fr 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+
+    background: white;
+
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Section Title */
+section.services > h2 {
+    min-width: 100%;
+    text-align: center;
+}
+
+/* Center tiles */
+.services > div {
+    place-self: center;
+}
+
+/* Service Tiles */
+.service-tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--neutral-color-1);
+    width: fit-content;
+    height: fit-content;
+}
+
+/* Service category images */
+.service-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 325px;
+    height: 250px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+/* Background gradients */
+.gradient-blue {
+    background: linear-gradient(135deg, rgba(114,164,215,1) 0%, rgba(60,86,113,1) 100%);
+}
+.gradient-red {
+    background: linear-gradient(135deg, rgba(219,59,59,1) 0%, rgba(117,32,32,1) 100%);
+}
+.gradient-yellow {
+    background: linear-gradient(135deg, rgba(249,169,82,1) 0%, rgba(155,83,5,1) 100%);
+}
+
+/* Service description */
+.service-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    text-align: center;
+
+    width: 325px;
+    gap: 0.1rem;
+    padding: 4px;
+}
+
+/* Learn more buttons */
+.service-button {
+    position: relative;
+    align-self: center;
+    background: var(--background-color-dark);
+    padding: 5px 20px;
+    margin-top: 10px;
+    width: 80%;
+    text-align: center;
+    color: var(--neutral-color-1);
+    text-decoration: none;
+    border-radius: 29px;
+    overflow: hidden;
+}
+
+.service-button-text {
+    position: relative;
+    z-index: 2;
+}
+
+/* circle animation in button */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    width: 0px;
+    height: 0px;
+    z-index: 1;
+}
+
+/* background of the circle animation */
+.circle-blue {
+    background: linear-gradient(135deg, rgba(114,164,215,1) 0%, rgba(60,86,113,1) 100%) !important;
+}
+
+.circle-red {
+    background: linear-gradient(135deg, rgba(219,59,59,1) 0%, rgba(117,32,32,1) 100%) !important;
+}
+
+.circle-yellow {
+    background: linear-gradient(135deg, rgba(249,169,82,1) 0%, rgba(155,83,5,1) 100%) !important;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+
+    padding: 2rem;
+}
+
+/* About Text Area */
+.about > div {
+    display: flex;
+    flex-direction: column;
+    
+    gap: 2rem;
+    
+    text-align: center;
+    color: white;
+}
+
+.about h2 {
+    line-height: 75%;
+}
+
+.about a {
+    background: var(--neutral-color-1);
+    text-decoration: none;
+    color: var(--background-color-dark);
+    font-weight: bold;
+    border-radius: 29px;
+}
+
+.about a:hover {
+    background: var(--background-color-light2);
+}
+
+/* About Image */
+.about > picture > img {
+    width: 300px;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* Address Section */
+.address {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 50vh 35vh;
+    align-items: center;
+
+    position: relative;
+}
+
+/* Map formatting */
+.address > iframe {
+    grid-column: 1/2;
+    grid-row: 1/3;
+    z-index: 1; /* Ensure iframe is behind the div */
+
+    width: 100%;
+    height: 85vh;
+    filter: grayscale(100%);
+}
+
+/* Iframe link */
+.address a {
+    color: white;
+}
+
+.address small {
+    display: flex;
+    justify-content: center;
+}
+
+/* Address container */
+.address div {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    z-index: 2; /* Ensure div is in front of the iframe */
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+
+    color: var(--neutral-color-1);
+    background: var(--background-color-dark);
+    width: 80vw;
+    height: fit-content;
+    padding: 2rem;
+}
+
+/* tablets */
+@media (min-width: 768px){
+
+    /* Service Section (Container) */
+    .services {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 3rem 1fr 1fr 1fr;
+        row-gap: 2rem;
+        column-gap: 2rem;
+    }
+
+    .services > h2 {
+        grid-column: 1/3;
+    }
+
+    .services > div:nth-child(even) {
+        place-self: end;
+    }
+
+    .services > div:nth-child(odd) {
+        place-self: start;
+    }
+}
+
+/* desktops */
+@media (min-width: 1280px){
+
+    /* Service Section (Container) */
+    .services {
+        grid-template-columns: 1fr 0.75fr 1fr;
+        grid-template-rows: 3rem 1fr 1fr;
+        row-gap: 2rem;
+        column-gap: 0;
+    }
+
+    .services > h2 {
+        grid-column: 1/4;
+    }
+
+    /* Remove place-self */
+    .services > div:nth-child(even) {
+        place-self: none;
+    }
+
+    .services > div:nth-child(odd) {
+        place-self: none;
+    }
+
+    /* Grid placement */
+    .services > div:nth-child(2) {
+        place-self: end;
+    }
+
+    .services > div:nth-child(3) {
+        place-self: center;
+    }
+
+    .services > div:nth-child(4) {
+        place-self: start;
+    }
+
+    .services > div:nth-child(5) {
+        place-self: end;
+    }
+
+    .services > div:nth-child(6) {
+        place-self: center;
+    }
+
+    .services > div:nth-child(7) {
+        place-self: start;
+        /* grid-column: 1/2 ;
+        grid-row: 3/4; */
+    }
+
+    .service-image {
+        width: 375px;
+    }
+    
+    /* Service description */
+    .service-details {
+        width: 375px;
+    }
+
+    /* iframe & address */
+    .address {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 60vh 5vh;
+        align-items: center;
+    
+        position: relative;
+    }
+
+    /* Map formatting */
+    .address > iframe {
+        grid-column: 1/3;
+        grid-row: 1/2;
+        z-index: 1; /* Ensure iframe is behind the div */
+
+        width: 100%;
+        height: 60vh;
+    }
+
+    /* Iframe link */
+    .address a {
+        color: white;
+    }
+
+    /* Address container */
+    .address div {
+        grid-column: 2/3;
+        grid-row: 1/2;
+        z-index: 2; /* Ensure div is in front of the iframe */
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translateY(-50%) translateX(-50%);
+
+        color: var(--neutral-color-1);
+        background: var(--background-color-dark);
+        width: fit-content;
+        height: fit-content;
+        padding: 3rem;
+    }
+
+    .address > small {
+        grid-column: 1/3;
+        grid-row: 2/3;
+    }
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sites/style_about.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
+
+    <!-- JS -->
+    <script src="js/components/header.js" defer></script>
+    <script src="js/components/Slider.js" defer></script>
+    <script src="js/components/sliderInitialization.js" defer></script>
+    <script src="js/animation/about.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body id="body">
+    <!-- Header -->
+    <header>
+        <!-- Desktop Menu -->
+        <nav class="main-navigation">
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <button id="burger"><i class="fa-solid fa-bars"></i></button>
+            <menu id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li class="trigger"><span>Services <i class="fa-solid fa-chevron-down" aria-label="chevron down icon"></i></span>
+                    <menu class="dropdown">
+                        <li><a href="analog-photography.html">Analog Photography</a></li>
+                        <li><a href="digital-photography.html">Digital Photography</a></li>
+                        <li><a href="videography.html">Videography</a></li>
+                        <li><a href="graphic-design.html">Graphic Design</a></li>
+                        <li><a href="social-media.html">Social Media</a></li>
+                        <li><a href="web-design.html">Web Design</a></li>
+                    </menu>
+                </li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a id="contact-cto" href="contact.html">Contact</a></li>  
+            </menu>
+        </nav>
+        <!-- Website Title -->
+        <div class="gradient-container">
+            <h1>About</h1> 
+            <span class="slogan">Hello, I'm Philippe Hafen!</span>
+        </div>
+    </header>
+    <main>
+        <!-- My Story Section -->
+        <section class="about">
+            <div class="text">
+                <h2>My Story</h2>
+                <p>Greetings and thank you for visiting my website.</p>
+                <p>Allow me to introduce myself. I am Philippe Hafen, a 24-year-old professional based near Basel, Switzerland. Following the completion of my commercial apprenticeship six years ago, I have dedicated myself to IT-related work and ongoing studies.</p>
+                <p>My passion for photography and videography has been a cornerstone of my life for many years. Recently, I have taken steps to enhance my skills in video production by completing a specialized course, aiming to broaden my knowledge and expertise. Currently, I am furthering my education in Web Design & Development at SAE Zurich.</p>
+                <p>Over nearly nine years, I have embarked on a journey of exploration through the lens of my camera, capturing the beauty and diversity of our planet. Through my work in photography and videography, I aim to share these experiences with others.</p>
+                <p>Each image and video I produce tells its own unique story, evoking a range of emotions in those who view them. This passion for visual storytelling has naturally led me to explore Web and Graphic Design, where I have gained a profound appreciation for the transformative impact of design on online experiences.</p>
+                <p>Social media serves as an essential platform, enabling me to connect with individuals across the globe and share my creative projects.</p>
+                <p>Should you have any inquiries or simply wish to connect, please do not hesitate to reach out via the contact form or email. I am always eager to engage with new individuals and explore collaborative opportunities.</p>
+            </div>
+            <!-- Slider -->
+            <div class="slider-container">
+                <div class="slider">
+                    <picture class="slide">
+                        <source srcset="assets/images/webp/about/slider1.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/about/slider1.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/about/slider1.jpg" alt="photographer taking a photo of man looking into the distance" height="300" loading="lazy">
+                    </picture>
+                    <picture class="slide">
+                        <source srcset="assets/images/webp/about/slider2.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/about/slider2.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/about/slider2.jpg" alt="two people looking into the camera screen on a film set" height="300" loading="lazy">
+                    </picture>
+                    <picture class="slide">
+                        <source srcset="assets/images/webp/about/slider3.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/about/slider3.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/about/slider3.jpg" alt="camera monitor showing a women on a film set" height="300" loading="lazy">
+                    </picture>
+                    <picture class="slide">
+                        <source srcset="assets/images/webp/about/slider4.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/about/slider4.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/about/slider4.jpg" alt="group photo of nine people standing on a stage" height="300" loading="lazy">
+                    </picture>
+                    <picture class="slide">
+                        <source srcset="assets/images/webp/about/slider5.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/about/slider5.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/about/slider5.jpg" alt="photographer taking a photo of two man" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <!-- Position Bar -->
+                <div class="position">
+                    <div class="bar">
+                        <span id="pos1"></span> 
+                    </div>
+                    <div class="bar">
+                        <span id="pos2"></span> 
+                    </div>
+                    <div class="bar">
+                        <span id="pos3"></span> 
+                    </div>
+                    <div class="bar">
+                        <span id="pos4"></span> 
+                    </div>
+                    <div class="bar">
+                        <span id="pos5"></span> 
+                    </div>
+                </div>
+                <!-- Slider Controls -->
+                <div class="controls-container">
+                    <button class="left"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="description">
+                      <button class="play"><i class="fa-solid fa-play activeIcon"></i><i class="fa-solid fa-pause"></i></button>
+                    </div>
+                    <button class="right"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+        <!-- Follow Section -->
+        <section class="follow">
+            <div>
+                <h2>Follow Me</h2>
+                <ul>
+                    <li><a href="https://www.instagram.com/harborvisuals/" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                    <li><a href="https://www.youtube.com/@harborvisuals" target="_blank"><i class="fa-brands fa-square-youtube"></i> YouTube</a></li>
+                    <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank"><i class="fa-brands fa-pinterest"></i> Pinterest</a></li>
+                </ul>
+            </div>
+            <picture>
+                <source srcset="assets/images/webp/about/phil_portrait.webp" type="image/webp">
+                <source srcset="assets/images/jpg_png/about/phil_portrait.png" type="image/jpeg">
+                <img class="gradient-blue" src="assets/images/jpg_png/about/phil_portrait.png" alt="portrait of Philippe Hafen standing with crossed arms" height="300">
+            </picture>
+        </section>
+        <!-- My Vision Section -->
+        <section class="about">
+            <div class="text">
+                <h2>My Vision</h2>
+                <p>My vision is rooted in a deep passion for creativity and a genuine curiosity about every human individual. I believe that artistic expression connects us on a profound level, removes boundaries and helps understanding each other.</p>
+                <p>For me, being creative is not just about producing aesthetically pleasing work—it is about finding solutions for real world problems and exploring the emotions, thoughts, and experiences that shape us. I am driven by a genuine desire to understand others and what they want to express, to capture the essence of their stories through my creative work.</p>
+                <p>Above all, my vision is simple yet profound: create something that inspires others. Whether it's a photograph, a video, a design, or a website, my goal is to touch hearts, inspire minds, and leave a lasting impression. Even if just one person is inspired or moved by my work, it is enough to fuel my passion and drive me forward in my creative journey.</p>
+            </div>
+        </section>
+        <!-- Quote Section -->
+        <section class="quote">
+            <!-- <p>"<span class="yellow">create</span> something that <span class="red">inspires</span><span class="blue"> others</span>."</p> -->
+            <p><span class="white1"></span><span class="yellow"></span><span class="white2"></span><span class="red"></span><span class="blue"></span><span class="white3"></span></p>
+            <picture>
+                <source srcset="assets/images/webp/about/phil_portrait_2.webp" type="image/webp">
+                <source srcset="assets/images/jpg_png/about/phil_portrait_2.png" type="image/jpeg">
+                <img src="assets/images/jpg_png/about/phil_portrait_2.png" alt="man looking inside the viewfinder of a camera aimed to the left side" height="300">
+            </picture>
+        </section>
+    </main>  
+     <!-- Footer -->
+    <footer>
+        <nav>
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <ul>
+                <li>Content</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li>Services</li>
+                <li><a href="analog-photography.html">Analog Photography</a></li>
+                <li><a href="digital-photography.html">Digital Photography</a></li>
+                <li><a href="videography.html">Videography</a></li>
+                <li><a href="web-design.html">Web Design</a></li>
+                <li><a href="graphic-design.html">Graphic Design</a></li>
+                <li><a href="social-media.html">Social Media</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul>
+                <li>Legal</li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Imprint</a></li>
+            </ul>
+            <ul>
+                <li>Social Media</li>
+                <li><a href="https://www.instagram.com/harborvisuals/" target="_blank">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@harborvisuals" target="_blank">YouTube</a></li>
+                <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank">Pinterest</a></li>
+            </ul>
+            <ul>
+                <li>Contact</li>
+                <li><a href="mailto:contact@harbor-visuals.com">contact@harbor-visuals.com</a></li>
+                <li><a href="tel:+41765891934">Tel.: +41 (0) 76 589 19 34</a></li>
+                <li>Schwalbenweg 24</li>
+                <li>4310 Rheinfelden</li>
+                <li>Switzerland</li>
+            </ul> 
+        </nav>
+        <small>&copy; 2024 Harbor Visuals </small>
+    </footer>
+</body>
+</html>

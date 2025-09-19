@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sites/style_social-media.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/vectors/favicon/favicon.ico">
+
+    <!-- JS -->
+    <script src="js/components/header.js" defer></script>
+    <script src="js/animation/services.js" defer></script>
+    <script src="js/animation/projectsTitle.js" defer></script>
+    <script src="js/components/projectGallery.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body id="body">
+    <!-- Header -->
+    <header>
+        <!-- Desktop Menu -->
+        <nav class="main-navigation">
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <button id="burger"><i class="fa-solid fa-bars"></i></button>
+            <menu id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="trigger"><span>Services <i class="fa-solid fa-chevron-down" aria-label="chevron down icon"></i></span>
+                    <menu class="dropdown">
+                        <li><a href="analog-photography.html">Analog Photography</a></li>
+                        <li><a href="digital-photography.html">Digital Photography</a></li>
+                        <li><a href="videography.html">Videography</a></li>
+                        <li><a href="graphic-design.html">Graphic Design</a></li>
+                        <li><a href="#">Social Media</a></li>
+                        <li><a href="web-design.html">Web Design</a></li>
+                    </menu>
+                </li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a id="contact-cto" href="contact.html">Contact</a></li>  
+            </menu>
+        </nav>
+        <!-- Website Title -->
+        <div class="gradient-container">
+            <h1>social media</h1> 
+            <span class="slogan">From Click to Share, Increase Your Reach!</span>
+        </div>
+    </header>
+    <main>
+        <!-- Service Intro Section -->
+        <section class="service-intro">
+            <p>Dive into the dynamic realm of social media, where innovation meets connectivity. With our social media services, we cultivate engaging online presences that captivate audiences and drive results. We harness the power of social platforms to elevate your brand's visibility and influence. Whether you're seeking to build a vibrant community or establish your brand's authority, our social media services empower you to connect, engage, and thrive in the digital landscape. Additionally, we ensure consistency across all your social media platforms, providing designs that seamlessly integrate with various content types."</p>
+        </section>
+        <!-- Services Section -->
+        <section class="services">
+            <h2>Services</h2>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/social-media/sub-services/StrategyService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/sub-services/StrategyService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/sub-services/StrategyService.jpg" alt="hand making a sketch on a paper" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Strategy</h3>
+                    <p>Crafting impactful social media strategies to elevate brands.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/social-media/sub-services/DesignService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/sub-services/DesignService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/sub-services/DesignService.jpg" alt="iphone with a social media post on screen" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Design</h3>
+                    <p>Transforming social media feeds with visually captivating designs.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/social-media/sub-services/ContentService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/sub-services/ContentService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/sub-services/ContentService.jpg" alt="smiling man at the drums" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Content</h3>
+                    <p>Creating share-worthy content for social platforms.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="projects">
+            <div class="text-wrapper">
+                <div class="text-container">
+                    <h2 class="outlined">Projects</h2>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Youth United</h3>
+                <p><a target="_blank" href="https://www.instagram.com/youthunited_zo">Youth United</a> is a youth group in Zurich where I redesigned the social media presence. From conceptualization to execution, I created custom templates for reminders, recaps, and more. Currently overseeing content creation and management, the goal is to craft engaging posts that resonate with the audience, ensuring a vibrant and dynamic digital presence.</p>
+                <picture class="full-image">
+                    <source srcset="assets/images/webp/services/social-media/projects/youth-united/socialfeed.webp" type="image/webp">
+                    <source srcset="assets/images/jpg_png/services/social-media/projects/youth-united/socialfeed.png" type="image/png">
+                    <img src="assets/images/jpg_png/services/social-media/projects/youth-united/socialfeed.png" alt="instagram feed with different posts" height="300" loading="lazy">
+                </picture>
+                <div class="project-gallery">
+                    <picture>
+                        <source srcset="assets/images/webp/services/social-media/projects/youth-united/preview/YU1.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU1.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU1.jpg" alt="outline of a house and information about a upcoming event" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/social-media/projects/youth-united/preview/YU2.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU2.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU2.jpg" alt="hand that draws something on a white board during a game" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/social-media/projects/youth-united/preview/YU3.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU3.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/social-media/projects/youth-united/preview/YU3.jpg" alt="turquoise alarm clock retro character holding up two signs with information on them" height="300" loading="lazy">
+                    </picture>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <ul>
+                <li>Content</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>Services</li>
+                <li><a href="analog-photography.html">Analog Photography</a></li>
+                <li><a href="digital-photography.html">Digital Photography</a></li>
+                <li><a href="videography.html">Videography</a></li>
+                <li><a href="web-design.html">Web Design</a></li>
+                <li><a href="graphic-design.html">Graphic Design</a></li>
+                <li><a href="#">Social Media</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul>
+                <li>Legal</li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Imprint</a></li>
+            </ul>
+            <ul>
+                <li>Social Media</li>
+                <li><a href="https://www.instagram.com/harborvisuals/" target="_blank">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@harborvisuals" target="_blank">YouTube</a></li>
+                <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank">Pinterest</a></li>
+            </ul>
+            <ul>
+                <li>Contact</li>
+                <li><a href="mailto:contact@harbor-visuals.com">contact@harbor-visuals.com</a></li>
+                <li><a href="tel:+41765891934">Tel.: +41 (0) 76 589 19 34</a></li>
+                <li>Schwalbenweg 24</li>
+                <li>4310 Rheinfelden</li>
+                <li>Switzerland</li>
+            </ul> 
+        </nav>
+        <small>&copy; 2024 Harbor Visuals </small>
+    </footer>
+</body>
+</html>

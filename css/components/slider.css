@@ -1,0 +1,137 @@
+/*  */
+  .slider-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem 0;
+  }
+
+  .slider {
+    max-width: 1250px;
+    width: 100%;
+    aspect-ratio: 16/9;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.75s ease-in-out, visibility 0.75s ease-in-out;
+  }
+
+  .active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .slide > img {
+      object-fit: contain;
+      max-width: 1250px;
+      width: 100%;
+      height: auto;
+  }
+
+  .position {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    position: relative;
+    top: -1.5rem;
+  }
+
+  .bar {
+    max-width: 50px;
+    width: 10vw;
+    height: 5px;
+    background: #a7a7a7ad;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .progress {
+    width: 100%;
+    height: 100%;
+    background: var(--main-color);
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .progress-animation {
+    animation: progressAnimation 3s ease-out forwards;
+  }
+
+  @keyframes progressAnimation {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+  }
+
+  .controls-container {
+    margin-top: 2rem;
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    position: relative;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+  }
+  
+  .left,
+  .right,
+  .play {
+    width: 50px;
+    height: 50px;
+    padding: 1rem;
+    color: var(--neutral-color-1);
+    background: var(--background-color-dark);
+    border: solid 2px #000000;
+  }
+
+  .play i {
+    display: none;
+  }
+
+  .activeIcon {
+    display: inline !important;
+  }  
+  
+  .left {
+    border-radius: 10px 0 0 10px;
+  }
+  
+  .right {
+    border-radius: 0 10px 10px 0;
+  }
+  
+  .controls-container h2 {
+    color: #000000;
+    font-size: 1.3rem;
+  }
+  
+  .controls-container p {
+    font-size: 1rem;
+    color: #000000;
+  }
+  
+  button:focus {
+    outline: none;
+  }
+  
+  button:hover {
+    background: var(--background-color-dark-2);
+    color: var(--main-color);
+    cursor: pointer;
+  }

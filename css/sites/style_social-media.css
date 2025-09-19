@@ -1,0 +1,45 @@
+@import url('../general/variables.css');
+@import url('../general/typography.css');
+@import url('../reset/reset.css');
+@import url('../components/header.css');
+@import url('../components/footer.css');
+@import url('../components/service-intro-subservices.css');
+@import url('../components/project-gallery.css');
+
+body {
+    background: var(--background-color-dark);
+}
+
+/* Header background gradient */
+.gradient-container {
+    background: linear-gradient(90deg, rgb(219, 59, 59) 0%, rgb(117, 32, 32) 100%);
+    background-size: 200%;
+   
+    animation: background-animation 10s infinite alternate;
+    animation-timing-function: linear;
+}
+
+/* Gradient animation */
+@keyframes background-animation {
+    0% {background-position: bottom left}
+    100% {background-position: top right;}
+}
+
+/* Overwrite the contact button background color */
+#contact-cto {
+    background: var(--background-color-dark) !important;
+}
+
+#contact-cto:hover {
+    background: var(--background-color-dark-2) !important;
+}
+
+/* tablets */
+@media (min-width: 768px) {
+
+}
+
+/* desktops */
+@media (min-width: 1280px){
+
+}

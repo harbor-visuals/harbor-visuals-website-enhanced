@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videography</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sites/style_videography.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/vectors/favicon/favicon.ico">
+
+    <!-- JS -->
+    <script src="js/components/header.js" defer></script>
+    <script src="js/components/accordion.js" defer></script>
+    <script src="js/animation/services.js" defer></script>
+    <script src="js/animation/projectsTitle.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body id="body">
+    <!-- Header -->
+    <header>
+        <!-- Desktop Menu -->
+        <nav class="main-navigation">
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <button id="burger"><i class="fa-solid fa-bars"></i></button>
+            <menu id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="trigger"><span>Services <i class="fa-solid fa-chevron-down" aria-label="chevron down icon"></i></span>
+                    <menu class="dropdown">
+                        <li><a href="analog-photography.html">Analog Photography</a></li>
+                        <li><a href="digital-photography.html">Digital Photography</a></li>
+                        <li><a href="#">Videography</a></li>
+                        <li><a href="graphic-design.html">Graphic Design</a></li>
+                        <li><a href="social-media.html">Social Media</a></li>
+                        <li><a href="web-design.html">Web Design</a></li>
+                    </menu>
+                </li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a id="contact-cto" href="contact.html">Contact</a></li>  
+            </menu>
+        </nav>
+        <!-- Website Title -->
+        <div class="gradient-container">
+            <h1>Videography</h1> 
+            <span class="slogan">Emotion in Motion From Script to Screen!</span>
+        </div>
+    </header>
+    <main>
+        <!-- Service Intro Section -->
+        <section class="service-intro">
+            <p>Step into the world of videography, where creativity flourishes amidst cutting-edge technology. At our videography service, we are passionate about crafting compelling videos that not only capture the essence of every moment but also ignite emotions and spark connections.</p>
+            <p>With our expertise and state-of-the-art equipment, we breathe life into your vision, transforming ideas into captivating visual stories. Whether you are seeking to showcase your brand, document a special event, or share your story with the world, our videography service is dedicated to delivering exceptional results. Join us on this exciting journey as we collaborate to create videos that leave a lasting impact and stand the test of time.</p>
+        </section>
+        <!-- Service Section -->
+        <section class="services">
+            <h2>Services</h2>
+            <div class="service-tile">
+                <div class="service-image">
+                    <video autoplay loop muted src="assets/videos/services/videography/sub-services/Story Service.mp4" alt="woman with US flag and transition to Swiss flag">
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Story</h3>
+                    <p>Bringing narratives to life through compelling visual storytelling.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <video autoplay loop muted src="assets/videos/services/videography/sub-services/Events Service.mp4" alt="lead singer performing a song in the middle of the crowd">
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Events</h3>
+                    <p>Capturing the essence of events through engaging videos.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <video autoplay loop muted src="assets/videos/services/videography/sub-services/Product Service.mp4" alt="artist laying out her artworks on a table">
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Products</h3>
+                    <p>Highlighting products with engaging video presentations.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="projects">
+            <div class="text-wrapper">
+                <div class="text-container">
+                    <h2 class="outlined">Projects</h2>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Music Video: Maggie</h3>
+                <p>As part of the final project for a video production course at SAE Zurich, my group and I collaborated on the music video “Maggie” for the Swiss singer-songwriter Linda Elys. Taking charge of the camera work and serving as Director of Photography, I played a pivotal role in the planning and execution stages. Additionally, I led the post-production efforts, overseeing editing and color grading alongside a fellow student. Our collective vision and dedication resulted in a visually stunning and harmonious music video experience.</p>
+                <div class="accordion">
+                    <button class="accordion-button"><span>Music Video: Maggie &#127925;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <picture>
+                                <source srcset="assets/images/webp/services/videography/projects/maggie/Videoplaceholder.webp" type="image/webp">
+                                <source srcset="assets/images/jpg/services/videography/projects/maggie/Videoplaceholder.jpg" type="image/jpeg">
+                                <img src="assets/images/jpg/services/videography/projects/maggie/Videoplaceholder.jpg" alt="placeholder photo for a video" loading="lazy">
+                            </picture>                    
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Floral Layne: The Journey</h3>
+                <p>Capturing the essence of artist Floral Layne's journey from California to Switzerland, this video serves as a introduction to her story. Delving into her relocation prompted by love, the footage offers a glimpse into her origins and the path that led her to Switzerland. Designed as a captivating welcome for website visitors, the video embodies Floral Layne's unique narrative and sets the stage for an immersive exploration of her artistry.</p>
+                <div class="accordion">
+                    <button class="accordion-button"><span>The Journey &#127803;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/R_rI_U5zw4I?si=UWOhWZ6-eElwdvVt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'The Journey'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <p>For this video the goal was to capture the magic of Floral Layne's Christmas market stall. From twinkling lights to joyful laughter, experience the warmth and charm of the season as we preserve this cherished memory for you to relive again and again.</p>
+                <div class="accordion">
+                    <button class="accordion-button"><span>Floral Layne Christmas Market &#127876;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/2BBAXyvjt6Q?si=OE5DDdPG3nyFEPKT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Floral Layne Christmas Market'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+            <div class="project">
+                <h3>Travel Videos</h3>
+                <p>For all my trips, I capture travel videos, showcasing foreign places and their landmarks. Each video is a visual diary, allowing viewers to immerse themselves in the beauty of each destination.</p>
+                <div class="accordion">
+                    <button class="accordion-button"><span>My Year 2023 &#128197;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/KcfZQQ1QPBo?si=cbYr-jBNsYVBnOUT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'My Year 2023'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>California &#127754;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/d24H1JiCueE?si=SmF3gsHelBmec6EU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'California'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Israel &#128042;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/vIUH_xXJafE?si=XbRZCK5FK1ipNoDb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Israel (long-version)'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Athens &#127963;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/x3jaj3KzddE?si=ot2tBEdzUMYnD295" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Athens'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Barcelona &#128003;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/N0-3tCy7PlU?si=VxNeiUQIG8cxMZQj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Barcelona'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Matterhorn &#129704;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/_cl7UXYS9fs?si=6ZlE9cKYPgEF5llv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Matterhorn'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>New York City &#128509;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/VJeXpYg9q44?si=EhHHz0irltE-5yH6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'New York'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Boston &#129408;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/g73vnlyfCAo?si=XurtOwB1XJ0sGsO0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Boston'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>Riviera &#128031;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/RMe8zVsQTDQ?si=OZCUQQ_9vWcxP2Ko" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Riviera'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+                <div class="accordion">
+                    <button class="accordion-button"><span>My Year 2018 &#128197;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/eGC5M7LeRBA?si=ch2I2raI-BnARIfL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'My Year 2018'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+            <div class="project">
+                <h3>Nature Videos</h3>
+                <p>Indulge in the wonder of nature with our captivating videos, inspired by the renowned BBC documentaries. Drawing from my fascination with the natural world, these videos offer a glimpse into the breathtaking landscapes and fascinating wildlife that grace our planet.</p>
+                <div class="accordion">
+                    <button class="accordion-button"><span>Night Sky &#10024;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/nOZ2HxyNTYk?si=_U8bohmUv-tHwf4k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Night Sky'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion">
+                    <button class="accordion-button"><span>Roam Through Nature - Grisons &#127807;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/vkW9mPLLYK8?si=V78rh0vCMpQaJQMa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Roam Through Nature'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion">
+                    <button class="accordion-button"><span>...a winter day in Switzerland &#9924;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/LS-acn95cD8?si=3_1D7o9nqsG7JXfq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: '...a winter day in Switzerland'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion">
+                    <button class="accordion-button"><span>The Mountains &#129704;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/Jy4friDTbDY?si=wRmBeWRHZ1I9bPvv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'The Mountains'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion">
+                    <button class="accordion-button"><span>grateful. thankful. blessed. &#128591;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/foGfubj4jtI?si=Uq5eUlZhuzyCehBF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'grateful. thankful. blessed.'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion">
+                    <button class="accordion-button"><span>Word of Life &#128214;</span><i class="fa-solid fa-plus activeIcon"></i><i class="fa-solid fa-minus"></i></button>
+                    <div class="accordion-content">
+                        <div class="project-gallery-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/gWdhWDpUnYE?si=96_AjtXLKp91CqgS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen aria-label="YouTube video: 'Word of Life'" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <ul>
+                <li>Content</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>Services</li>
+                <li><a href="analog-photography.html">Analog Photography</a></li>
+                <li><a href="digital-photography.html">Digital Photography</a></li>
+                <li><a href="#">Videography</a></li>
+                <li><a href="web-design.html">Web Design</a></li>
+                <li><a href="graphic-design.html">Graphic Design</a></li>
+                <li><a href="social-media.html">Social Media</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul>
+                <li>Legal</li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Imprint</a></li>
+            </ul>
+            <ul>
+                <li>Social Media</li>
+                <li><a href="https://www.instagram.com/harborvisuals/" target="_blank">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@harborvisuals" target="_blank">YouTube</a></li>
+                <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank">Pinterest</a></li>
+            </ul>
+            <ul>
+                <li>Contact</li>
+                <li><a href="mailto:contact@harbor-visuals.com">contact@harbor-visuals.com</a></li>
+                <li><a href="tel:+41765891934">Tel.: +41 (0) 76 589 19 34</a></li>
+                <li>Schwalbenweg 24</li>
+                <li>4310 Rheinfelden</li>
+                <li>Switzerland</li>
+            </ul> 
+        </nav>
+        <small>&copy; 2024 Harbor Visuals </small>
+    </footer>
+</body>
+</html>

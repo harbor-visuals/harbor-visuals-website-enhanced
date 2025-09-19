@@ -1,0 +1,166 @@
+@import url('../general/variables.css');
+@import url('../general/typography.css');
+@import url('../reset/reset.css');
+@import url('../components/header.css');
+@import url('../components/footer.css');
+@import url('../components/slider.css');
+
+body {
+    background: var(--background-color-dark);
+    width: 100vw;
+
+    /* needed to prevent horizontal scrollbar */
+    overflow-x: hidden;
+}
+
+/* Header background gradient */
+.gradient-container {
+    background: linear-gradient(90deg, var(--background-color-dark) 0%, var(--background-color-dark-2) 100%);
+    background-size: 200%;
+    
+    animation: background-animation 10s infinite alternate;
+    animation-timing-function: linear;
+}
+
+/* Gradient animation */
+@keyframes background-animation {
+    0% {background-position: bottom left}
+    100% {background-position: top right;}
+}
+
+/* Story & Vision Section */
+.about {
+    background: var(--neutral-color-1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.text {
+    padding: 2rem 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Follow Section */
+.follow {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 2rem;
+}
+
+/* Follow link area */
+.follow > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    text-align: left;
+    color: white;
+    margin: 3rem;
+}
+
+.follow h2 {
+    line-height: 75%;
+}
+
+.follow li {
+    list-style-type: none;
+}
+
+.follow a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: var(--neutral-color-1);
+}
+
+.follow a:hover {
+    color: var(--background-color-light2);
+}
+
+/* About Image */
+.follow > picture > img {
+    width: 300px;
+    height: auto;
+    border-radius: 50%;
+}
+
+
+/* Background gradients */
+.gradient-blue {
+    background: linear-gradient(135deg, rgba(114,164,215,1) 0%, rgba(60,86,113,1) 100%);
+}
+
+/* Quote */
+.quote {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 20vh 1fr;
+    background: var(--neutral-color-1);
+}
+
+.quote > p {
+    text-transform: uppercase;
+    text-align: center;
+    font-family: var(--heading-font-family);
+    font-size: 2rem;
+    line-height: 2rem;
+    align-self: center;
+    padding: 2rem 15%;
+}
+
+/* Yellow Word in Quote */
+span.yellow {
+    color: var(--secondary-color);
+}
+
+/* Red Word in Quote */
+span.red {
+    color: var(--accent-color);
+}
+span.red::before  {
+    content: "\a";
+    white-space: pre;
+}
+
+/* Blue Word in Quote */
+span.blue {
+    color: var(--main-color);
+}
+
+/* Image */
+.quote img {
+    max-width: 80%;
+    height: auto;
+    max-height: 100%;
+}
+
+.quote > picture {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/* tablets */
+@media (min-width: 768px){
+    /* Quote */
+    .quote {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 50vh;
+        background: var(--neutral-color-1);
+
+    }
+}
+
+/* desktops */
+@media (min-width: 1280px){
+    .text {
+        padding: 2rem 20%;
+    }
+}

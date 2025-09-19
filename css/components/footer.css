@@ -1,0 +1,61 @@
+/* Footer */
+/* Footer background */
+footer {
+    color: var(--neutral-color-1);
+    padding: 4rem 10%;
+}
+
+/* Logo in footer */
+footer img {
+    height: 6.5rem;
+    filter: grayscale(100%) brightness(400%);
+}
+
+/* Links in footer */
+footer a {
+    color: var(--neutral-color-1);
+}
+
+footer a:hover {
+    color: var(--background-color-light2);
+}
+
+footer li {
+    list-style-type: none;
+}
+
+/* Link collection headings */
+footer li:first-child {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+footer > nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: space-around;
+    padding-bottom: 3rem;
+}
+
+/* Copyright */
+footer small {
+    display: block;
+    text-align: center;
+}
+
+/* tablets */
+@media (min-width: 768px){
+
+}
+
+/* desktops */
+@media (min-width: 1280px){
+    /* Footer */
+    footer > nav {
+        flex-direction: row;
+        gap: 2rem;
+        justify-content: space-around;
+        padding-bottom: 3rem;
+    }
+}

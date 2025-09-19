@@ -1,0 +1,194 @@
+[
+    {
+        "id": 1,
+        "title": "Nikon D850",
+        "content": "The Nikon D850 is a high-resolution DSLR ideal for professional photography and videography, offering full-frame 45.7MP images and 4K UHD video recording.",
+        "image": "nikond850",
+        "alt": "Nikon D850 DSLR camera",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 2,
+        "title": "Nikon 24-70mm",
+        "content": "The Nikon 24-70mm F2.8E ED VR is a versatile zoom lens perfect for a wide range of subjects, from portraits to landscapes, with vibration reduction for sharp images.",
+        "image": "nikon2470",
+        "alt": "Nikon 24-70mm camera lens",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 3,
+        "title": "Nikon 70-200mm",
+        "content": "The Nikon 70-200mm F2.8E ED VR is a telephoto zoom lens favored for sports and wildlife photography, featuring fast autofocus and effective image stabilization.",
+        "image": "nikon70200",
+        "alt": "Nikon 70-200mm camera lens",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 4,
+        "title": "Nikon 14-24mm",
+        "content": "The Nikon 14-24mm F2.8E ED is an ultra-wide-angle lens, excellent for architectural and landscape photography, offering sharp and distortion-free images.",
+        "image": "nikon1424",
+        "alt": "Nikon 14-24mm camera lens",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 5,
+        "title": "Nikon 200-500mm",
+        "content": "The Nikon 200-500mm is a super-telephoto zoom lens, ideal for wildlife and bird photography, providing excellent reach and image stabilization for distant subjects.",
+        "image": "nikon200500",
+        "alt": "Nikon 200-500mm camera lens",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 6,
+        "title": "Nikon SB 5000",
+        "content": "The Nikon 200-500mm is a super-telephoto zoom lens, ideal for wildlife and bird photography, providing excellent reach and image stabilization for distant subjects.",
+        "image": "nikonsb5000",
+        "alt": "Nikon SB 5000 camera flash system",
+        "categories": ["digital", "social"]
+    },
+    {
+        "id": 7,
+        "title": "Nikon FE",
+        "content": "The Nikon FE is a classic film SLR camera known for its reliability and compatibility with a wide range of Nikon lenses, perfect for both amateur and professional photographers.",
+        "image": "nikonfe",
+        "alt": "Nikon FE SLR camera",
+        "categories": ["analog"]
+    },
+    {
+        "id": 8,
+        "title": "Nikon FE2",
+        "content": "The Nikon FE2 is an advanced film SLR with improved shutter speeds and flash sync capabilities, ideal for photographers seeking more precise exposure control.",
+        "image": "nikonfe2",
+        "alt": "Nikon FE2 SLR camera",
+        "categories": ["analog"]
+    },
+    {
+        "id": 9,
+        "title": "Konica Hexar AF",
+        "content": "The Konica Hexar AF is a high-quality 35mm point-and-shoot camera with a fast f/2 lens and silent operation, making it perfect for street and candid photography.",
+        "image": "konicahexaraf",
+        "alt": "Konica Hexar AF point-and-shoot camera",
+        "categories": ["analog"]
+    },
+    {
+        "id": 10,
+        "title": "Minolta X700",
+        "content": "The Minolta X700 is a versatile film SLR camera featuring program, aperture, and manual modes, ideal for photographers who want full creative control over their shots.",
+        "image": "minoltax700",
+        "alt": "Minolta X700 SLR camera",
+        "categories": ["analog"]
+    },
+    {
+        "id": 11,
+        "title": "Nishika N8000",
+        "content": "The Nishika N8000 is a unique 3D film camera that captures four slightly different images, creating a lenticular print for a stereoscopic 3D effect, great for creative and novelty photography.",
+        "image": "nishikan8000",
+        "alt": "Nishika N8000 3D film camera",
+        "categories": ["analog"]
+    },
+    {
+        "id": 12,
+        "title": "Sony A7S III",
+        "content": "The Sony A7S III is a full-frame mirrorless camera known for its exceptional low-light performance and 4K video capabilities, perfect for professional videographers.",
+        "image": "sonya7siii",
+        "alt": "Sony A7S III system camera",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 13,
+        "title": "Sony 24-70mm",
+        "content": "The Sony FE 24-70 mm f/2.8 GM II is a versatile zoom lens offering sharpness and speed, ideal for a range of subjects from portraits to landscapes.",
+        "image": "sony2470",
+        "alt": "Sony 24-70mm camera lens",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 14,
+        "title": "Sony 24mm",
+        "content": "The Sony FE 24mm F1.4 GM is a prime lens with a wide aperture, delivering excellent image quality and bokeh, perfect for astrophotography and low-light scenarios.",
+        "image": "sony24",
+        "alt": "Sony 24mm camera lens",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 15,
+        "title": "Sirui Venus 50mm",
+        "content": "The Sirui Venus 50mm T2.9, Sony E is a cine lens designed for professional video production, offering sharp, high-quality imagery with smooth focus and aperture control.",
+        "image": "sirui50",
+        "alt": "Sirui 50mm camera lens",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 16,
+        "title": "Rode Mic Pro+",
+        "content": "The Rode Video Mic Pro + is a high-quality shotgun microphone, perfect for capturing professional-grade audio for video productions, interviews, and field recordings.",
+        "image": "rodevideomicpro",
+        "alt": "Rode Video Mic Pro camera microphone",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 17,
+        "title": "Atomos Shinobi",
+        "content": "The Atomos Shinobi is a 5-inch HDMI monitor that provides a bright, accurate display for videographers and photographers, ideal for on-camera monitoring.",
+        "image": "atomosshinobi",
+        "alt": "Atomos Shinobi camera monitor",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 18,
+        "title": "DJI Mavic 3",
+        "content": "The DJI Mavic 3 is a high-end drone featuring a dual-camera system and advanced obstacle sensing, perfect for aerial photography and videography.",
+        "image": "djimavic3",
+        "alt": "DJI Mavic 3 camera drone",
+        "categories": ["digital", "video", "social"]
+    },
+    {
+        "id": 19,
+        "title": "Joby Gorilla Pod",
+        "content": "The Joby Gorilla Pod is a flexible tripod that can be mounted virtually anywhere, making it ideal for vloggers, photographers, and videographers needing versatile support.",
+        "image": "jobygorilla",
+        "alt": "Joby Gorilla Pod tripod",
+        "categories": ["digital", "video", "social"]
+    },
+    {
+        "id": 20,
+        "title": "SmallRig RM120",
+        "content": "The SmallRig RM120 is a compact LED light panel offering adjustable brightness and color temperature, perfect for on-the-go video lighting and photography.",
+        "image": "smallrigrm120",
+        "alt": "SmallRig RM120 video light",
+        "categories": ["video", "social"]
+    },
+    {
+        "id": 21,
+        "title": "Apple iPad Pro",
+        "content": "The Apple iPad Pro 12.9 inch is a powerful tablet with a Liquid Retina display and M1 chip, perfect for creative professionals, multitasking, and high-performance tasks.",
+        "image": "ipad",
+        "alt": "Apple iPad Pro tablet",
+        "categories": ["graphic", "social", "web"]
+    },
+    {
+        "id": 22,
+        "title": "Apple Pencil",
+        "content": "The Apple Pencil 2. Gen is a stylus designed for the iPad Pro, offering precision, pressure sensitivity, and a seamless connection, ideal for artists, designers, and note-takers.",
+        "image": "applepencil",
+        "alt": "Apple Pencil stylus",
+        "categories": ["graphic", "social", "web"]
+    },
+    {
+        "id": 23,
+        "title": "Lenovo X1",
+        "content": "The Lenovo X1 Extreme Gen 3 is a high-performance laptop featuring a 4K display, powerful processors, and robust graphics, ideal for professionals needing a portable workstation.",
+        "image": "lenovox1extreme",
+        "alt": "SmallRig RM120 video light",
+        "categories": ["analog", "digital", "video", "graphic", "social", "web"]
+    },
+    {
+        "id": 24,
+        "title": "Wacom Intuos",
+        "content": "The Wacom Intuos Pro M is a medium-sized drawing tablet with pressure-sensitive pen technology, perfect for digital artists and designers seeking precise control and a natural drawing experience.",
+        "image": "wacomintuospro",
+        "alt": "SmallRig RM120 video light",
+        "categories": ["graphic", "social", "web"]
+    }
+]

@@ -1,0 +1,130 @@
+/* equipment Intro */
+.equipment-intro {
+    background: var(--neutral-color-1);
+    padding: 2rem 15%;
+}
+
+/* equipment Section (Container) */
+.equipments {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: white;
+
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Section Title */
+section.equipments > h2 {
+    min-width: 100%;
+    text-align: center;
+}
+
+/* equipment Tiles */
+.equipment-tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    background: var(--neutral-color-1);
+    width: fit-content;
+    height: fit-content;
+}
+
+/* equipment category images */
+.equipment-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 325px;
+    height: 250px;
+    overflow: hidden;
+    margin: 0 auto;
+
+}
+
+.equipment-image > img {
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+.equipment-image > video {
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+/* equipment description */
+.equipment-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    width: 350px;
+    gap: 0.1rem;
+    padding: 4px;
+}
+
+.equipment-details > p {
+    margin-bottom: 1rem;
+}
+
+.category-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.category {
+    font-size: 75%;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: var(--neutral-color-1);
+}
+
+.analog {
+    background-color: var(--main-color);
+}
+
+.digital {
+    background-color: var(--accent-color);
+}
+
+.video {
+    background-color: var(--secondary-color);
+}
+
+.web {
+    background-color: var(--secondary-color);
+}
+
+.graphic {
+    background-color: var(--main-color);
+}
+
+.social {
+    background-color: var(--accent-color);
+}
+
+/* tablets */
+@media (min-width: 768px){
+   
+}
+
+/* desktops */
+@media (min-width: 1280px){
+    
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sites/style_web-design.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/vectors/favicon/favicon.ico">
+
+    <!-- JS -->
+    <script src="js/components/header.js" defer></script>
+    <script src="js/animation/services.js" defer></script>
+    <script src="js/animation/projectsTitle.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body id="body">
+    <!-- header -->
+    <header>
+        <!-- Desktop Menu -->
+        <nav class="main-navigation">
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <button id="burger"><i class="fa-solid fa-bars"></i></button>
+            <menu id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="trigger"><span>Services <i class="fa-solid fa-chevron-down" aria-label="chevron down icon"></i></span>
+                    <menu class="dropdown">
+                        <li><a href="analog-photography.html">Analog Photography</a></li>
+                        <li><a href="digital-photography.html">Digital Photography</a></li>
+                        <li><a href="videography.html">Videography</a></li>
+                        <li><a href="graphic-design.html">Graphic Design</a></li>
+                        <li><a href="social-media.html">Social Media</a></li>
+                        <li><a href="#">Web Design</a></li>
+                    </menu>
+                </li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a id="contact-cto" href="contact.html">Contact</a></li>  
+            </menu>
+        </nav>
+        <!-- Website Title -->
+        <div class="gradient-container">
+            <h1>Web Design</h1> 
+            <span class="slogan">Where Creativity Meets Functionality!</span>
+        </div>
+    </header>
+    <main>
+        <!-- Service Intro Section -->
+        <section class="service-intro">
+            <p>Explore the possibilities of web design with us. With a keen eye for design and a passion for crafting memorable online experiences, we specialize in building websites that stand out in the digital landscape. From sleek and modern layouts to intuitive user interfaces, our web design services are tailored to your unique needs and goals. Join us on a journey to build a digital presence that not only embodies your brand but also serves as a cornerstone of your success.</p>
+        </section>
+        <!-- Service Section -->
+        <section class="services">
+            <h2>Services</h2>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/web-design/sub-services/DesignService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/web-design/sub-services/DesignService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/web-design/sub-services/DesignService.jpg" alt="wireframe website layout with pencil on top" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Website Design</h3>
+                    <p>Crafting user-centric websites that captivate and convert visitors.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/web-design/sub-services/DevelopmentService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/web-design/sub-services/DevelopmentService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/web-design/sub-services/DevelopmentService.jpg" alt="html code of a website" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">Development</h3>
+                    <p>Building robust digital solutions tailored to your unique needs.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <div class="service-image">
+                    <picture class="service-image">
+                        <source srcset="assets/images/webp/services/web-design/sub-services/E-commerceService.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/web-design/sub-services/E-commerceService.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/web-design/sub-services/E-commerceService.jpg" alt="coffee packaging with logo on it" height="300" loading="lazy">
+                    </picture>
+                </div>
+                <div class="service-details">
+                    <h3 class="service-title">E-Commerce</h3>
+                    <p>Empowering businesses with scalable e-commerce solutions.</p>
+                </div>
+            </div>
+        </section>
+        <section class="projects">
+            <div class="text-wrapper">
+                <div class="text-container">
+                    <h2 class="outlined">Projects</h2>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Floral Layne Website</h3>
+                <p>With the latest website project I created a website for <a target="_blank" href="https://www.floral-layne.shop/">Floral Layne</a>. Seamlessly blending brand identity with artistic vision, we've crafted a captivating online platform that showcases the essence of Floral Layne's artistry. From information about the brand to an intuitive online shop, visitors can immerse themselves in the beauty of her creations and easily purchase their favorite pieces. Utilizing the versatile CMS platform Wix for this project to ensure that the artist can effortlessly manage and update her online presence moving forward.</p>
+                <picture class="full-image">
+                    <source srcset="assets/images/webp/services/web-design/projects/floral-layne/floral-layne-website.webp" type="image/webp">
+                    <source srcset="assets/images/jpg_png/services/web-design/projects/floral-layne/floral-layne-website.jpeg" type="image/jpeg">
+                    <img height="300" src="assets/images/jpg_png/services/web-design/projects/floral-layne/floral-layne-website.jpeg" alt="clients website start page" loading="lazy">
+                </picture>
+                
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <ul>
+                <li>Content</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>Services</li>
+                <li><a href="analog-photography.html">Analog Photography</a></li>
+                <li><a href="digital-photography.html">Digital Photography</a></li>
+                <li><a href="videography.html">Videography</a></li>
+                <li><a href="#">Web Design</a></li>
+                <li><a href="graphic-design.html">Graphic Design</a></li>
+                <li><a href="social-media.html">Social Media</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul>
+                <li>Legal</li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Imprint</a></li>
+            </ul>
+            <ul>
+                <li>Social Media</li>
+                <li><a href="https://www.instagram.com/harborvisuals/" target="_blank">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@harborvisuals" target="_blank">YouTube</a></li>
+                <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank">Pinterest</a></li>
+            </ul>
+            <ul>
+                <li>Contact</li>
+                <li><a href="mailto:contact@harbor-visuals.com">contact@harbor-visuals.com</a></li>
+                <li><a href="tel:+41765891934">Tel.: +41 (0) 76 589 19 34</a></li>
+                <li>Schwalbenweg 24</li>
+                <li>4310 Rheinfelden</li>
+                <li>Switzerland</li>
+            </ul> 
+        </nav>
+        <small>&copy; 2024 Harbor Visuals </small>
+    </footer>
+</body>
+</html>

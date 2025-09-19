@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Design</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/sites/style_analog-photography.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/vectors/favicon/favicon.ico">
+
+    <!-- JS -->
+    <script src="js/components/header.js" defer></script>
+    <script src="js/animation/services.js" defer></script>
+    <script src="js/animation/projectsTitle.js" defer></script>
+    <script src="js/components/projectGallery.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body id="body">
+    <!-- Header -->
+    <header>
+        <!-- Desktop Menu -->
+        <nav class="main-navigation">
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <button id="burger"><i class="fa-solid fa-bars"></i></button>
+            <menu id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="trigger"><span>Services <i class="fa-solid fa-chevron-down" aria-label="chevron down icon"></i></span>
+                    <menu class="dropdown">
+                        <li><a href="analog-photography.html">Analog Photography</a></li>
+                        <li><a href="digital-photography.html">Digital Photography</a></li>
+                        <li><a href="videography.html">Videography</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                        <li><a href="social-media.html">Social Media</a></li>
+                        <li><a href="web-design.html">Web Design</a></li>
+                    </menu>
+                </li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a id="contact-cto" href="contact.html">Contact</a></li>  
+            </menu>
+        </nav>
+        <!-- Website Title -->
+        <div class="gradient-container">
+            <h1>Graphic Design</h1> 
+            <span class="slogan">When Shapes Unite, Meaning Takes Shape!</span>
+        </div>
+    </header>
+    <main>
+        <!-- Service Intro Section -->
+        <section class="service-intro">
+            <p>Welcome to our Graphic Design service, where creativity meets innovation. With a keen eye for detail and a passion for design, we specialize in understanding and solving your unique challenges. For us, every design should resonate with your audience, ensuring every project is a seamless blend of creativity and functionality. From conceptualization to execution, we craft visually stunning solutions that leave a lasting impression. Whether it is revamping your brand identity or creating impactful marketing materials, join us as we embark on a journey to transform your vision into reality.</p>
+        </section>
+        <!-- Services Section -->
+        <section class="services">
+            <h2>Services</h2>
+            <div class="service-tile">
+                <picture class="service-image">
+                    <source srcset="assets/images/webp/services/graphic-design/sub-services/LogoService.webp" type="image/webp">
+                    <source srcset="assets/images/jpg_png/services/graphic-design/sub-services/LogoService.jpg" type="image/jpeg">
+                    <img src="assets/images/jpg_png/services/graphic-design/sub-services/LogoService.jpg" alt="hands holding an iPad with a wordmark logo consisting of a U and a P on the screen" height="300" loading="lazy">
+                </picture>
+                <div class="service-details">
+                    <h3 class="service-title">Logo</h3>
+                    <p>Crafting distinctive logos that leave a lasting impression.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <picture class="service-image">
+                    <source srcset="assets/images/webp/services/graphic-design/sub-services/BrandIdentityService.webp" type="image/webp">
+                    <source srcset="assets/images/jpg_png/services/graphic-design/sub-services/BrandIdentityService.jpg" type="image/jpeg">
+                    <img src="assets/images/jpg_png/services/graphic-design/sub-services/BrandIdentityService.jpg" alt="corner of a sheet of paper with an engraved logo displaying a flower consisting of multiple hearts" height="300" loading="lazy">
+                </picture>
+                <div class="service-details">
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p>Creating cohesive brand identities that resonate with customers.</p>
+                </div>
+            </div>
+            <div class="service-tile">
+                <picture class="service-image">
+                    <source srcset="assets/images/webp/services/graphic-design/sub-services/IllustrationService.webp" type="image/webp">
+                    <source srcset="assets/images/jpg_png/services/graphic-design/sub-services/IllustrationService.jpg" type="image/jpeg">
+                    <img src="assets/images/jpg_png/services/graphic-design/sub-services/IllustrationService.jpg" alt="photo book in the style of a magazine lies on a white background" height="300" loading="lazy">
+                </picture>
+                <div class="service-details">
+                    <h3 class="service-title">Illustrations</h3>
+                    <p>Bringing ideas to life through captivating illustrations.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="projects">
+            <div class="text-wrapper">
+                <div class="text-container">
+                    <h2 class="outlined">Projects</h2>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Floral Layne Brand Identity</h3>
+                <p>Step into the world of artist Floral Layne through a meticulously crafted visual identity designed to embody her coastal vibe and artistic values. With a focus on professionalism and evocative design, I curated a brand identity that captures the essence of Floral Layne's mission. From vibrant color palettes to appealing typography, every element is thoughtfully considered to bring her vision to life.</p>
+                <div class="project-gallery">
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/StackedLogo.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/StackedLogo.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/StackedLogo.jpg" alt="stacked logo displaying a flower consisting of multiple hearts with one heart highlighted" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/HorizontalLogo.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/HorizontalLogo.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/HorizontalLogo.jpg" alt="horizontal logo displaying a flower consisting of multiple hearts with one heart highlighted" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Icon.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Icon.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Icon.jpg" alt="logo icon displaying a flower consisting of multiple hearts with one heart highlighted" height="300" loading="lazy">
+                    </picture>
+                    
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Badge.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Badge.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Badge.jpg" alt="badge logo displaying a flower consisting of multiple hearts with one heart highlighted" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Badge(capitalized).webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Badge(capitalized).jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Badge(capitalized).jpg" alt="badge logo displaying a flower consisting of multiple hearts with one heart highlighted" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Favicon.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Favicon.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Favicon.jpg" alt="favicon consisting of a heart" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/MainColor.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/MainColor.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/MainColor.jpg" alt="color card showing the color antique white" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/SecondaryColor.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/SecondaryColor.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/SecondaryColor.jpg" alt="color card showing the color copper" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/AccentColor.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/AccentColor.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/AccentColor.jpg" alt="color card showing the color urobilin" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/AccentColor2.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/AccentColor2.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/AccentColor2.jpg" alt="color card showing the color golden brown" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Social.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Social.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Social.jpg" alt="social media feed mockup" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Coffee.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Coffee.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Coffee.jpg" alt="coffee packaging mockup with logo on it" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Document.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Document.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Document.jpg" alt="document mockup with engraved logo in the corner" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/BusinessCard.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/BusinessCard.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/BusinessCard.jpg" alt="business card mockup with logo" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/floral-layne/preview/Shirt.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Shirt.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/floral-layne/preview/Shirt.jpg" alt="t-shirt mockup with logo" height="300" loading="lazy">
+                    </picture>                    
+                </div>
+            </div>
+            <div class="project">
+                <h3>Harbor of Refuge</h3>
+                <p><a target="_blank" href="https://www.instagram.com/harborofrefuge">Harbor of Refuge</a> is a design site I created to practice my graphic design regularly and to encourage people in their faith and give them some hope in their daily lives.</p>
+                <div class="project-gallery">
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D1.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D1.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D1.jpg" alt="green radio retro character dancing" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D2.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D2.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D2.jpg" alt="smartphone retro character getting a plan handed by a book retro character" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D3.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D3.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D3.jpg" alt="basketball retro character wearing a hat with folded hands" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D4.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D4.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D4.jpg" alt="movie clapperboard" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D5.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D5.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D5.jpg" alt="box of matches and a burning match" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D6.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D6.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D6.jpg" alt="green medical glass bottle with cork stopper" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D7.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D7.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D7.jpg" alt="lighthouse on the coast shines towards the sea" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D8.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D8.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D8.jpg" alt="vintage pickup with flag on the back" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D9.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D9.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D9.jpg" alt="mountains during sunrise with a green hill and red barn in front" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D10.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D10.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D10.jpg" alt="cowboy boots with decorative stitching" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D11.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D11.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D11.jpg" alt="old compass showing the direction" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D12.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D12.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D12.jpg" alt="coffee pot that fills a coffee cup" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D13.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D13.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D13.jpg" alt="old car with one wheel missing" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D14.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D14.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D14.jpg" alt="signpost with a cowboy hat on it and a cactus next to it" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D15.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D15.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D15.jpg" alt="single autumn leaf with a label on it" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D16.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D16.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D16.jpg" alt="head of a lion" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D17.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D17.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D17.jpg" alt="cowboy riding a rodeo horse" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D18.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D18.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D18.jpg" alt="deer walking through a field" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D19.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D19.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D19.jpg" alt="bowl with loaves of bread and fishes" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D20.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D20.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D20.jpg" alt="sand clock containing water and a plant" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D21.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D21.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D21.jpg" alt="fisher man holding up a catched fish" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D22.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D22.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D22.jpg" alt="man walking on a path holding up a map" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D23.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D23.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D23.jpg" alt="ship navigating through a storm" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D24.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D24.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D24.jpg" alt="surfer riding a wave during sunset" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D25.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D25.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D25.jpg" alt="anchor with a rope attached to it" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D26.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D26.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D26.jpg" alt="book with a rock foundation and a house with two trees on it" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D27.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D27.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D27.jpg" alt="royal crown with engraved cross" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D28.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D28.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D28.jpg" alt="shepherd holding a young sheep" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D29.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D29.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D29.jpg" alt="salt shaker in the shape of a light bulb, with the globe in the background" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/harbor-of-refuge/preview/D30.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D30.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/harbor-of-refuge/preview/D30.jpg" alt="enamel mug with colored flowers" height="300" loading="lazy">
+                    </picture>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Unleash Potential</h3>
+                <p>UnleashPotential is a fictional LMS system. I created a brand identity that looks appealing to potential customers and investors.</p>
+                <div class="project-gallery">
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/unleash-potential/preview/UnleashPotentiallogo.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/UnleashPotentiallogo.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/UnleashPotentiallogo.jpg" alt="wordmark logo with the letter U and P" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/unleash-potential/preview/businesscardmockup.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/businesscardmockup.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/businesscardmockup.jpg" alt="business cards with front and back visible" height="300" loading="lazy">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/images/webp/services/graphic-design/projects/unleash-potential/preview/handoutmockup.webp" type="image/webp">
+                        <source srcset="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/handoutmockup.jpg" type="image/jpeg">
+                        <img src="assets/images/jpg_png/services/graphic-design/projects/unleash-potential/preview/handoutmockup.jpg" alt="stack of company brochures" height="300" loading="lazy">
+                    </picture>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <a href="index.html"><img height="300" src="assets/vectors/logo/HV_horizontal_white.svg" alt="Harbor Visuals Logo"></a>
+            <ul>
+                <li>Content</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>Services</li>
+                <li><a href="analog-photography.html">Analog Photography</a></li>
+                <li><a href="digital-photography.html">Digital Photography</a></li>
+                <li><a href="videography.html">Videography</a></li>
+                <li><a href="web-design.html">Web Design</a></li>
+                <li><a href="#">Graphic Design</a></li>
+                <li><a href="social-media.html">Social Media</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul>
+                <li>Legal</li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Imprint</a></li>
+            </ul>
+            <ul>
+                <li>Social Media</li>
+                <li><a href="https://www.instagram.com/harborvisuals/" target="_blank">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@harborvisuals" target="_blank">YouTube</a></li>
+                <li><a href="https://ch.linkedin.com/in/philippe-hafen" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.pinterest.ch/harborvisuals/" target="_blank">Pinterest</a></li>
+            </ul>
+            <ul>
+                <li>Contact</li>
+                <li><a href="mailto:contact@harbor-visuals.com">contact@harbor-visuals.com</a></li>
+                <li><a href="tel:+41765891934">Tel.: +41 (0) 76 589 19 34</a></li>
+                <li>Schwalbenweg 24</li>
+                <li>4310 Rheinfelden</li>
+                <li>Switzerland</li>
+            </ul> 
+        </nav>
+        <small>&copy; 2024 Harbor Visuals </small>
+    </footer>
+</body>
+</html>
